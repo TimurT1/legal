@@ -1,0 +1,27 @@
+body {
+    /* background-color: skyblue; */
+    height: 100vh;
+    width: 100vw;
+    position: absolute;
+    background-image: url("../../src/Image/logotype.png");
+    background-size: 30%;
+    background-repeat: no-repeat;
+    background-position: -8% 40%;
+    /* z-index: 10;  */
+    display: flex;
+    justify-content: center;
+    /* overflow: hidden; */
+}
+
+.common-bold {
+    font-weight: 700;
+}
+
+.common-underline {
+    text-decoration: underline;
+}
+
+.imageExpert {
+    display: flex;
+    justify-content: center;
+}
